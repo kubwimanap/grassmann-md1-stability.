@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Prepared image data: not redistributed (see data/README.md)
+data/*.csv
+!data/synthetic_covariance_100x100.csv
